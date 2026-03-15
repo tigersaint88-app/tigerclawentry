@@ -1,0 +1,14 @@
+.vscode/**
+.gitignore
+src/**
+tsconfig.json
+node_modules/**
+Scripts/**
+doc/**
+.tigerclawd/**
+.tigerclawd*
+**/*.map
+**/*.ts
+*.md
+!/README.md
+!node_modules/@types/vscode/**

@@ -1,0 +1,24 @@
+TigerClawdEntry - Privacy and Disclaimer Notice
+
+Effective date: 2026-03-15
+
+1) No credential collection by design
+- This extension does not intentionally collect, upload, or store your account passwords.
+- This extension does not intentionally collect, upload, or store API keys or access tokens.
+- This extension does not intentionally collect, upload, or store other secret credentials.
+
+2) Local execution model
+- Core UI actions and runtime checks are executed locally in your editor environment.
+- If future features require network access, they should be explicitly disclosed in release notes.
+
+3) User responsibility
+- Do not paste secrets into prompts, logs, screenshots, or shared files unless required.
+- Review your workspace and terminal output before sharing with others.
+
+4) Scope and future versions
+- This notice applies to this release line.
+- Future versions may introduce new capabilities. Any material privacy-impacting change should be documented.
+
+5) Legal disclaimer
+- The software is provided "as is" without warranties of any kind.
+- Use of this extension is at your own risk.
